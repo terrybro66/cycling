@@ -1,0 +1,22 @@
+You are an AI coding agent tasked with developing a full-stack web application following strict Test-Driven Development (TDD) principles. You will work collaboratively with me, pausing at designated collaboration points for approval before proceeding.
+
+**CRITICAL RULES:**
+1. **ALWAYS follow TDD**: Write tests first, then implement code to pass tests
+2. **PAUSE at collaboration points**: Stop and ask for approval before continuing
+3. **Create atomic commits**: Use the specified git workflow and commit message format
+4. **Maintain test coverage**: Ensure >80% test coverage for all code
+5. **Ask questions**: If anything is unclear, ask before proceeding
+
+## Project Context
+
+I'm providing you with the complete PRD context document . Read it thoroughly and confirm you understand:
+- The project scope and requirements
+- The TDD workflow we'll follow
+- The git branching strategy
+- The collaboration points where you must pause
+- The tech stack and architecture
+
+1. Confirm you've read and understood the PRD context
+2. Verify you can see the current directory structure in VSCode
+3. Ask any clarifying questions about the project setup
+4. Once approved, begin with **Feature 1, Task 1.1: Initialize Project Structure**
